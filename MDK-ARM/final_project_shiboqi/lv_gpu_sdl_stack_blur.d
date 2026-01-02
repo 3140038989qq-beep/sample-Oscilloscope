@@ -1,0 +1,14 @@
+final_project_shiboqi\lv_gpu_sdl_stack_blur.o: ..\GUI\lvgl\src\gpu\sdl\lv_gpu_sdl_stack_blur.c
+final_project_shiboqi\lv_gpu_sdl_stack_blur.o: ..\GUI\lvgl\src\gpu\sdl\lv_gpu_sdl_stack_blur.h
+final_project_shiboqi\lv_gpu_sdl_stack_blur.o: ..\GUI\lvgl\src\gpu\sdl\../../lv_conf_internal.h
+final_project_shiboqi\lv_gpu_sdl_stack_blur.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+final_project_shiboqi\lv_gpu_sdl_stack_blur.o: ..\GUI\lvgl\src\gpu\sdl\../../lv_conf_kconfig.h
+final_project_shiboqi\lv_gpu_sdl_stack_blur.o: ..\GUI\lvgl\src\gpu\sdl\../../../../lv_conf.h
+final_project_shiboqi\lv_gpu_sdl_stack_blur.o: ..\GUI\lvgl\src\gpu\sdl\../../misc/lv_color.h
+final_project_shiboqi\lv_gpu_sdl_stack_blur.o: ..\GUI\lvgl\src\gpu\sdl\../../misc/lv_assert.h
+final_project_shiboqi\lv_gpu_sdl_stack_blur.o: ..\GUI\lvgl\src\gpu\sdl\../../misc/lv_log.h
+final_project_shiboqi\lv_gpu_sdl_stack_blur.o: ..\GUI\lvgl\src\gpu\sdl\../../misc/lv_types.h
+final_project_shiboqi\lv_gpu_sdl_stack_blur.o: ..\GUI\lvgl\src\gpu\sdl\../../misc/lv_mem.h
+final_project_shiboqi\lv_gpu_sdl_stack_blur.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+final_project_shiboqi\lv_gpu_sdl_stack_blur.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+final_project_shiboqi\lv_gpu_sdl_stack_blur.o: ..\GUI\lvgl\src\gpu\sdl\../../misc/lv_math.h

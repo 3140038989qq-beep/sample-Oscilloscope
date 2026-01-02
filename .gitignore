@@ -1,0 +1,26 @@
+# --- Keil MDK ---
+*.uvguix.* # 忽略界面配置（每个人电脑显示不一样，没必要传）
+*.uvoptx          # 忽略选项配置
+Listings/         # 忽略生成的列表文件夹
+Objects/          # 忽略生成的对象文件夹（包含 .o, .d, .axf 等）
+*.bak             # 忽略备份文件
+*.dep             # 忽略依赖文件
+
+# --- STM32CubeIDE / Eclipse ---
+Debug/            # 忽略调试输出
+Release/          # 忽略发布输出
+.settings/        # 忽略本地 IDE 设置
+
+# --- 编译生成物 ---
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+
+# --- 操作系统/编辑器 ---
+.DS_Store
+Thumbs.db
+.vscode/          # 如果你用 VS Code，可选忽略

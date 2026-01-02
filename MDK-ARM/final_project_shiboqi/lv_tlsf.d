@@ -1,0 +1,13 @@
+final_project_shiboqi\lv_tlsf.o: ..\GUI\lvgl\src\misc\lv_tlsf.c
+final_project_shiboqi\lv_tlsf.o: ..\GUI\lvgl\src\misc\../lv_conf_internal.h
+final_project_shiboqi\lv_tlsf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+final_project_shiboqi\lv_tlsf.o: ..\GUI\lvgl\src\misc\../lv_conf_kconfig.h
+final_project_shiboqi\lv_tlsf.o: ..\GUI\lvgl\src\misc\../../../lv_conf.h
+final_project_shiboqi\lv_tlsf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\limits.h
+final_project_shiboqi\lv_tlsf.o: ..\GUI\lvgl\src\misc\lv_tlsf.h
+final_project_shiboqi\lv_tlsf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+final_project_shiboqi\lv_tlsf.o: ..\GUI\lvgl\src\misc\lv_mem.h
+final_project_shiboqi\lv_tlsf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+final_project_shiboqi\lv_tlsf.o: ..\GUI\lvgl\src\misc\lv_types.h
+final_project_shiboqi\lv_tlsf.o: ..\GUI\lvgl\src\misc\lv_log.h
+final_project_shiboqi\lv_tlsf.o: ..\GUI\lvgl\src\misc\lv_assert.h

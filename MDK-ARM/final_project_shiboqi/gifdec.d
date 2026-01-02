@@ -1,0 +1,16 @@
+final_project_shiboqi\gifdec.o: ..\GUI\lvgl\src\extra\libs\gif\gifdec.c
+final_project_shiboqi\gifdec.o: ..\GUI\lvgl\src\extra\libs\gif\gifdec.h
+final_project_shiboqi\gifdec.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+final_project_shiboqi\gifdec.o: ..\GUI\lvgl\src\extra\libs\gif\../../../misc/lv_fs.h
+final_project_shiboqi\gifdec.o: ..\GUI\lvgl\src\extra\libs\gif\../../../misc/../lv_conf_internal.h
+final_project_shiboqi\gifdec.o: ..\GUI\lvgl\src\extra\libs\gif\../../../misc/../lv_conf_kconfig.h
+final_project_shiboqi\gifdec.o: ..\GUI\lvgl\src\extra\libs\gif\../../../misc/../../../lv_conf.h
+final_project_shiboqi\gifdec.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+final_project_shiboqi\gifdec.o: ..\GUI\lvgl\src\extra\libs\gif\../../../misc/lv_log.h
+final_project_shiboqi\gifdec.o: ..\GUI\lvgl\src\extra\libs\gif\../../../misc/lv_types.h
+final_project_shiboqi\gifdec.o: ..\GUI\lvgl\src\extra\libs\gif\../../../misc/lv_mem.h
+final_project_shiboqi\gifdec.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+final_project_shiboqi\gifdec.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+final_project_shiboqi\gifdec.o: ..\GUI\lvgl\src\extra\libs\gif\../../../misc/lv_color.h
+final_project_shiboqi\gifdec.o: ..\GUI\lvgl\src\extra\libs\gif\../../../misc/lv_assert.h
+final_project_shiboqi\gifdec.o: ..\GUI\lvgl\src\extra\libs\gif\../../../misc/lv_math.h

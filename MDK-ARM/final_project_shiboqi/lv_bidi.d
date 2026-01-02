@@ -1,0 +1,17 @@
+final_project_shiboqi\lv_bidi.o: ..\GUI\lvgl\src\misc\lv_bidi.c
+final_project_shiboqi\lv_bidi.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+final_project_shiboqi\lv_bidi.o: ..\GUI\lvgl\src\misc\lv_bidi.h
+final_project_shiboqi\lv_bidi.o: ..\GUI\lvgl\src\misc\../lv_conf_internal.h
+final_project_shiboqi\lv_bidi.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+final_project_shiboqi\lv_bidi.o: ..\GUI\lvgl\src\misc\../lv_conf_kconfig.h
+final_project_shiboqi\lv_bidi.o: ..\GUI\lvgl\src\misc\../../../lv_conf.h
+final_project_shiboqi\lv_bidi.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+final_project_shiboqi\lv_bidi.o: ..\GUI\lvgl\src\misc\lv_txt.h
+final_project_shiboqi\lv_bidi.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+final_project_shiboqi\lv_bidi.o: ..\GUI\lvgl\src\misc\lv_area.h
+final_project_shiboqi\lv_bidi.o: ..\GUI\lvgl\src\misc\../font/lv_font.h
+final_project_shiboqi\lv_bidi.o: ..\GUI\lvgl\src\misc\../font/lv_symbol_def.h
+final_project_shiboqi\lv_bidi.o: ..\GUI\lvgl\src\misc\lv_printf.h
+final_project_shiboqi\lv_bidi.o: ..\GUI\lvgl\src\misc\lv_types.h
+final_project_shiboqi\lv_bidi.o: ..\GUI\lvgl\src\misc\../misc/lv_mem.h
+final_project_shiboqi\lv_bidi.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h

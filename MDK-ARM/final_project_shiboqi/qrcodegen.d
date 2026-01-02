@@ -1,0 +1,9 @@
+final_project_shiboqi\qrcodegen.o: ..\GUI\lvgl\src\extra\libs\qrcode\qrcodegen.c
+final_project_shiboqi\qrcodegen.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\assert.h
+final_project_shiboqi\qrcodegen.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\limits.h
+final_project_shiboqi\qrcodegen.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+final_project_shiboqi\qrcodegen.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+final_project_shiboqi\qrcodegen.o: ..\GUI\lvgl\src\extra\libs\qrcode\qrcodegen.h
+final_project_shiboqi\qrcodegen.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+final_project_shiboqi\qrcodegen.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+final_project_shiboqi\qrcodegen.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h

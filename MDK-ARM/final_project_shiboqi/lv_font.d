@@ -1,0 +1,16 @@
+final_project_shiboqi\lv_font.o: ..\GUI\lvgl\src\font\lv_font.c
+final_project_shiboqi\lv_font.o: ..\GUI\lvgl\src\font\lv_font.h
+final_project_shiboqi\lv_font.o: ..\GUI\lvgl\src\font\../lv_conf_internal.h
+final_project_shiboqi\lv_font.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+final_project_shiboqi\lv_font.o: ..\GUI\lvgl\src\font\../lv_conf_kconfig.h
+final_project_shiboqi\lv_font.o: ..\GUI\lvgl\src\font\../../../lv_conf.h
+final_project_shiboqi\lv_font.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+final_project_shiboqi\lv_font.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+final_project_shiboqi\lv_font.o: ..\GUI\lvgl\src\font\lv_symbol_def.h
+final_project_shiboqi\lv_font.o: ..\GUI\lvgl\src\font\../misc/lv_area.h
+final_project_shiboqi\lv_font.o: ..\GUI\lvgl\src\font\../misc/lv_utils.h
+final_project_shiboqi\lv_font.o: ..\GUI\lvgl\src\font\../misc/lv_log.h
+final_project_shiboqi\lv_font.o: ..\GUI\lvgl\src\font\../misc/lv_types.h
+final_project_shiboqi\lv_font.o: ..\GUI\lvgl\src\font\../misc/lv_assert.h
+final_project_shiboqi\lv_font.o: ..\GUI\lvgl\src\font\../misc/lv_mem.h
+final_project_shiboqi\lv_font.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h

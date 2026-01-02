@@ -1,0 +1,10 @@
+final_project_shiboqi\lv_printf.o: ..\GUI\lvgl\src\misc\lv_printf.c
+final_project_shiboqi\lv_printf.o: ..\GUI\lvgl\src\misc\lv_printf.h
+final_project_shiboqi\lv_printf.o: ..\GUI\lvgl\src\misc\../lv_conf_internal.h
+final_project_shiboqi\lv_printf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+final_project_shiboqi\lv_printf.o: ..\GUI\lvgl\src\misc\../lv_conf_kconfig.h
+final_project_shiboqi\lv_printf.o: ..\GUI\lvgl\src\misc\../../../lv_conf.h
+final_project_shiboqi\lv_printf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+final_project_shiboqi\lv_printf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+final_project_shiboqi\lv_printf.o: ..\GUI\lvgl\src\misc\lv_types.h
+final_project_shiboqi\lv_printf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
